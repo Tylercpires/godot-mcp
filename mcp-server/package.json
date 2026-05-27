@@ -1,0 +1,17 @@
+{
+  "name": "godot-mcp",
+  "version": "1.0.0",
+  "description": "MCP server — bridges Claude to a running Godot editor instance",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "godot-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0"
+  }
+}
