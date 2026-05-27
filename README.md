@@ -248,3 +248,9 @@ Once the above steps are done, you can safely delete the `godot-mcp` repository 
 - **Port 6400** is hardcoded in both `plugin.gd` and `index.js`. To change it, update `PORT` in `plugin.gd` and `port` in the `GodotClient` constructor in `index.js`.
 - The plugin only affects the **editor**. It is not included in exported builds.
 - The MCP server has only been tested with Claude. While it *should* support other MCP-compatible client, compatibility is not guaranteed, and will likely require additional configuration.
+
+---
+
+## Disclaimer
+
+This project is an independent, community-developed tool and is in no way affiliated with, endorsed by, or associated with [Godot Engine](https://godotengine.org/) or [Anthropic](https://www.anthropic.com/). All trademarks and registered trademarks are the property of their respective owners.
