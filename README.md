@@ -1,6 +1,6 @@
 # godot-mcp
 
-An MCP server that allows Claude to interface with Godot. Inspect the scene tree, modify nodes, read and write project files, play/stop scenes, and more.
+An MCP server that allows Claude to interface with Godot. Inspect the scene tree, modify nodes, read/write project files, play/stop scenes, and more.
 
 ---
 
