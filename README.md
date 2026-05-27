@@ -1,6 +1,6 @@
 # godot-mcp
 
-A two-part bridge that lets Claude read and manipulate a **live Godot 4 editor instance** in real time. Inspect the scene tree, modify nodes, read and write project files, play/stop scenes, and more.
+An MCP server that allows Claude to interface with Godot. Inspect the scene tree, modify nodes, read and write project files, play/stop scenes, and more.
 
 ---
 
