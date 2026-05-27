@@ -253,4 +253,4 @@ Once the above steps are done, you can safely delete the `godot-mcp` repository 
 
 ## Disclaimer
 
-This project is an independent, community-developed tool and is in no way affiliated with, endorsed by, or associated with [Godot Engine](https://godotengine.org/) or [Anthropic](https://www.anthropic.com/). All trademarks and registered trademarks are the property of their respective owners.
+This project is an independent, community-developed tool and is in no way affiliated with, endorsed by, or associated with [Godot](https://godotengine.org/) or [Anthropic](https://www.anthropic.com/). All trademarks and registered trademarks are the property of their respective owners.
